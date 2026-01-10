@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const footer = () => {
-    return <footer className="bg-dark-alternate text-white mt-52">
+    return <footer className="bg-dark-alternate text-white">
         <div className="container mx-auto flex justify-between pt-14 pb-24 px-5">
             <div className="w-105">
                 <Image src="/images/logo-footer.svg" alt="logo sporton footer" width={187} height={44}/>
